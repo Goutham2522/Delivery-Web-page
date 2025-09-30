@@ -1,0 +1,595 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JTG Eats - Authentic Home Cooked Food Delivery</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">JTGeats</div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="#home-section">Home</a></li>
+                    <li><a href="#about-section">About</a></li>
+                    <li><a href="#menu-section">Menu</a></li>
+                    <li><a href="#blog-section">Blog</a></li>
+                    <li><a href="#contact-section">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-icons">
+                <div class="search-container">
+                    <input type="text" class="search-input" placeholder="Search...">
+                    <div class="search-suggestions" id="headerSearchSuggestions"></div>
+                    <button class="search-icon-btn"><img src="assets/search.png" alt="Search"></button>
+                    </div>
+                    <button class="cart-icon-btn">
+                        <div class="cart-icon">
+                            <img src="assets/cart.png" alt="Cart">
+                            <span>0</span>
+                        </div>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+    <main>
+        <section id="home-section" class="landing-section">
+    <div class="landing-content">
+        <h1>Authentic Home food in India</h1>
+        <p>JTGeats is a courier service in which authentic home cook food is delivered to a customer.</p>
+        <div class="search-bar">
+            <input type="text" id="landingSearchInput" placeholder="Search food you love">
+            <div class="search-suggestions" id="landingSearchSuggestions"></div>
+            <button id="landingSearchBtn" class="search-btn">Search</button>
+        </div>
+    </div>
+    <div class="landing-image">
+        <img src="assets/cook.webp" alt="Chef cooking">
+    </div>
+</section>
+
+<section id="menu-section" class="kitchen-section">
+    <div class="kitchen-header">
+        <h2>Home Kitchen</h2>
+        <button class="currency-btn" id="currencyBtn">Convert to USD</button>
+    </div>
+    <div class="food-grid">
+        <div class="food-item" data-id="pizza1" data-name="Tandoori Panner Pizza" data-price="450">
+            <div class="food-image-wrapper">
+                <img src="assets/pizza1.webp" alt="Tandoori-pizza">
+                <span class="discount-tag">35%</span>
+            </div>
+            <div class="item-info">
+                <h3 class="food-title">Tandoori Panner Pizza <img src="assets/Veg_symbol.png" alt="Veg Symbol" class="food-symbol"></h3>
+                <div class="item-details">
+                    <div class="rating-time">
+                        <span class="rating-icon">★</span>
+                        <span class="rating-value">4.5</span>
+                        <span class="time">(50-79 min)</span>
+                    </div>
+                    <div class="item-actions">
+                        <span class="price-container" data-inr="450" data-discount="35">
+                            <span class="discounted-price"></span>
+                            <span class="actual-price"></span>
+                        </span>
+                        <button class="add-btn add-to-cart-btn">+</button>
+                        <div class="quantity-control">
+                            <button class="remove-from-cart-btn">-</button>
+                            <span class="quantity">0</span>
+                            <button class="add-to-cart-btn">+</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="food-item" data-id="pizza2" data-name="Home made pizza" data-price="380">
+            <div class="food-image-wrapper">
+                <img src="assets/pizza2.webp" alt="Home made pizza">
+                <span class="discount-tag">30%</span>
+            </div>
+            <div class="item-info">
+                <h3 class="food-title">Veggie Paradise pizza <img src="assets/Veg_symbol.png" alt="Veg Symbol" class="food-symbol"></h3>
+                <div class="item-details">
+                    <div class="rating-time">
+                        <span class="rating-icon">★</span>
+                        <span class="rating-value">4.3</span>
+                        <span class="time">(50-79 min)</span>
+                    </div>
+                    <div class="item-actions">
+                        <span class="price-container" data-inr="380" data-discount="30">
+                            <span class="discounted-price"></span>
+                            <span class="actual-price"></span>
+                        </span>
+                        <button class="add-btn add-to-cart-btn">+</button>
+                        <div class="quantity-control">
+                            <button class="remove-from-cart-btn">-</button>
+                            <span class="quantity">0</span>
+                            <button class="add-to-cart-btn">+</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="food-item" data-id="pizza3" data-name="Home made pizza" data-price="500">
+            <div class="food-image-wrapper">
+                <img src="assets/pizza3.jpg" alt="Home made pizza">
+                <span class="discount-tag">40%</span>
+            </div>
+            <div class="item-info">
+                <h3 class="food-title">Pepperoni Chicken pizza <img src="assets/Non_veg_symbol.png" alt="Non-Veg Symbol" class="food-symbol"></h3>
+                <div class="item-details">
+                    <div class="rating-time">
+                        <span class="rating-icon">★</span>
+                        <span class="rating-value">4.2</span>
+                        <span class="time">(50-79 min)</span>
+                    </div>
+                    <div class="item-actions">
+                        <span class="price-container" data-inr="500" data-discount="40">
+                            <span class="discounted-price"></span>
+                            <span class="actual-price"></span>
+                        </span>
+                        <button class="add-btn add-to-cart-btn">+</button>
+                        <div class="quantity-control">
+                            <button class="remove-from-cart-btn">-</button>
+                            <span class="quantity">0</span>
+                            <button class="add-to-cart-btn">+</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="food-item" data-id="pizza4" data-name="Home made pizza" data-price="340">
+            <div class="food-image-wrapper">
+                <img src="assets/pizza4.jpg" alt="Home made pizza">
+                <span class="discount-tag">20%</span>
+            </div>
+            <div class="item-info">
+                <h3 class="food-title">Tandoori Vegetable pizza <img src="assets/Veg_symbol.png" alt="Veg Symbol" class="food-symbol"></h3>
+                <div class="item-details">
+                    <div class="rating-time">
+                        <span class="rating-icon">★</span>
+                        <span class="rating-value">4.0</span>
+                        <span class="time">(50-79 min)</span>
+                    </div>
+                    <div class="item-actions">
+                        <span class="price-container" data-inr="340" data-discount="20">
+                            <span class="discounted-price"></span>
+                            <span class="actual-price"></span>
+                        </span>
+                        <button class="add-btn add-to-cart-btn">+</button>
+                        <div class="quantity-control">
+                            <button class="remove-from-cart-btn">-</button>
+                            <span class="quantity">0</span>
+                            <button class="add-to-cart-btn">+</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="food-item" data-id="pizza5" data-name="Home made pizza" data-price="300">
+            <div class="food-image-wrapper">
+                <img src="assets/pizza5.jpg" alt="Home made pizza">
+                <span class="discount-tag">15%</span>
+            </div>
+            <div class="item-info">
+                <h3 class="food-title">Classic Italian pizza <img src="assets/Veg_symbol.png" alt="Veg Symbol" class="food-symbol"></h3>
+                <div class="item-details">
+                    <div class="rating-time">
+                        <span class="rating-icon">★</span>
+                        <span class="rating-value">3.8</span>
+                        <span class="time">(50-79 min)</span>
+                    </div>
+                    <div class="item-actions">
+                        <span class="price-container" data-inr="300" data-discount="15">
+                            <span class="discounted-price"></span>
+                            <span class="actual-price"></span>
+                        </span>
+                        <button class="add-btn add-to-cart-btn">+</button>
+                        <div class="quantity-control">
+                            <button class="remove-from-cart-btn">-</button>
+                            <span class="quantity">0</span>
+                            <button class="add-to-cart-btn">+</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="food-item" data-id="pizza6" data-name="Home made pizza" data-price="280">
+            <div class="food-image-wrapper">
+                <img src="assets/pizza6.jpg" alt="Home made pizza">
+                <span class="discount-tag">10%</span>
+            </div>
+            <div class="item-info">
+                <h3 class="food-title">Margherita Cheese pizza<img src="assets/Veg_symbol.png" alt="Veg Symbol" class="food-symbol"></h3>
+                <div class="item-details">
+                    <div class="rating-time">
+                        <span class="rating-icon">★</span>
+                        <span class="rating-value">4.1</span>
+                        <span class="time">(50-79 min)</span>
+                    </div>
+                    <div class="item-actions">
+                        <span class="price-container" data-inr="280" data-discount="10">
+                            <span class="discounted-price"></span>
+                            <span class="actual-price"></span>
+                        </span>
+                        <button class="add-btn add-to-cart-btn">+</button>
+                        <div class="quantity-control">
+                            <button class="remove-from-cart-btn">-</button>
+                            <span class="quantity">0</span>
+                            <button class="add-to-cart-btn">+</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="food-item" data-id="pizza7" data-name="Home made pizza" data-price="480">
+            <div class="food-image-wrapper">
+                <img src="assets/pizza7.jpg" alt="Home made pizza">
+                <span class="discount-tag">25%</span>
+            </div>
+            <div class="item-info">
+                <h3 class="food-title">Margherita Pizza <img src="assets/Non_veg_symbol.png" alt="Non-Veg Symbol" class="food-symbol"></h3>
+                <div class="item-details">
+                    <div class="rating-time">
+                        <span class="rating-icon">★</span>
+                        <span class="rating-value">4.6</span>
+                        <span class="time">(50-79 min)</span>
+                    </div>
+                    <div class="item-actions">
+                        <span class="price-container" data-inr="480" data-discount="25">
+                            <span class="discounted-price"></span>
+                            <span class="actual-price"></span>
+                        </span>
+                        <button class="add-btn add-to-cart-btn">+</button>
+                        <div class="quantity-control">
+                            <button class="remove-from-cart-btn">-</button>
+                            <span class="quantity">0</span>
+                            <button class="add-to-cart-btn">+</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="food-item" data-id="pizza8" data-name="Home made pizza" data-price="350">
+            <div class="food-image-wrapper">
+                <img src="assets/pizza8.jpg" alt="Home made pizza">
+                <span class="discount-tag">30%</span>
+            </div>
+            <div class="item-info">
+                <h3 class="food-title">Veggie Delight Pizza <img src="assets/Veg_symbol.png" alt="Veg Symbol" class="food-symbol"></h3>
+                <div class="item-details">
+                    <div class="rating-time">
+                        <span class="rating-icon">★</span>
+                        <span class="rating-value">4.3</span>
+                        <span class="time">(50-79 min)</span>
+                    </div>
+                    <div class="item-actions">
+                        <span class="price-container" data-inr="350" data-discount="30">
+                            <span class="discounted-price"></span>
+                            <span class="actual-price"></span>
+                        </span>
+                        <button class="add-btn add-to-cart-btn">+</button>
+                        <div class="quantity-control">
+                            <button class="remove-from-cart-btn">-</button>
+                            <span class="quantity">0</span>
+                            <button class="add-to-cart-btn">+</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="food-item" data-id="pizza9" data-name="Home made pizza" data-price="520">
+            <div class="food-image-wrapper">
+                <img src="assets/pizza9.jpg" alt="Home made pizza">
+                <span class="discount-tag">40%</span>
+            </div>
+            <div class="item-info">
+                <h3 class="food-title">Supreme Delight pizza <img src="assets/Non_veg_symbol.png" alt="Non-Veg Symbol" class="food-symbol"></h3>
+                <div class="item-details">
+                    <div class="rating-time">
+                        <span class="rating-icon">★</span>
+                        <span class="rating-value">4.7</span>
+                        <span class="time">(50-79 min)</span>
+                    </div>
+                    <div class="item-actions">
+                        <span class="price-container" data-inr="520" data-discount="40">
+                            <span class="discounted-price"></span>
+                            <span class="actual-price"></span>
+                        </span>
+                        <button class="add-btn add-to-cart-btn">+</button>
+                        <div class="quantity-control">
+                            <button class="remove-from-cart-btn">-</button>
+                            <span class="quantity">0</span>
+                            <button class="add-to-cart-btn">+</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="food-item" data-id="pizza10" data-name="Home made pizza" data-price="550">
+            <div class="food-image-wrapper">
+                <img src="assets/pizza10.jpg" alt="Home made pizza">
+                <span class="discount-tag">35%</span>
+            </div>
+            <div class="item-info">
+                <h3 class="food-title">Margherita pizza<img src="assets/Non_veg_symbol.png" alt="Non-Veg Symbol" class="food-symbol"></h3>
+                <div class="item-details">
+                    <div class="rating-time">
+                        <span class="rating-icon">★</span>
+                        <span class="rating-value">4.7</span>
+                        <span class="time">(50-79 min)</span>
+                    </div>
+                    <div class="item-actions">
+                        <span class="price-container" data-inr="550" data-discount="35">
+                            <span class="discounted-price"></span>
+                            <span class="actual-price"></span>
+                        </span>
+                        <button class="add-btn add-to-cart-btn">+</button>
+                        <div class="quantity-control">
+                            <button class="remove-from-cart-btn">-</button>
+                            <span class="quantity">0</span>
+                            <button class="add-to-cart-btn">+</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="food-item" data-id="pizza11" data-name="Home made pizza" data-price="320">
+            <div class="food-image-wrapper">
+                <img src="assets/pizza11.jpg" alt="Home made pizza">
+                <span class="discount-tag">25%</span>
+            </div>
+            <div class="item-info">
+                <h3 class="food-title">Cheese corn pizza <img src="assets/Veg_symbol.png" alt="Veg Symbol" class="food-symbol"></h3>
+                <div class="item-details">
+                    <div class="rating-time">
+                        <span class="rating-icon">★</span>
+                        <span class="rating-value">4.3</span>
+                        <span class="time">(50-79 min)</span>
+                    </div>
+                    <div class="item-actions">
+                        <span class="price-container" data-inr="320" data-discount="25">
+                            <span class="discounted-price"></span>
+                            <span class="actual-price"></span>
+                        </span>
+                        <button class="add-btn add-to-cart-btn">+</button>
+                        <div class="quantity-control">
+                            <button class="remove-from-cart-btn">-</button>
+                            <span class="quantity">0</span>
+                            <button class="add-to-cart-btn">+</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="food-item" data-id="pizza12" data-name="Home made pizza" data-price="340">
+            <div class="food-image-wrapper">
+                <img src="assets/pizza12.jpg" alt="Home made pizza">
+                <span class="discount-tag">20%</span>
+            </div>
+            <div class="item-info">
+                <h3 class="food-title">Mushroom Supreme pizza <img src="assets/Veg_symbol.png" alt="Veg Symbol" class="food-symbol"></h3>
+                <div class="item-details">
+                    <div class="rating-time">
+                        <span class="rating-icon">★</span>
+                        <span class="rating-value">4.4</span>
+                        <span class="time">(50-79 min)</span>
+                    </div>
+                    <div class="item-actions">
+                        <span class="price-container" data-inr="340" data-discount="20">
+                            <span class="discounted-price"></span>
+                            <span class="actual-price"></span>
+                        </span>
+                        <button class="add-btn add-to-cart-btn">+</button>
+                        <div class="quantity-control">
+                            <button class="remove-from-cart-btn">-</button>
+                            <span class="quantity">0</span>
+                            <button class="add-to-cart-btn">+</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <h3>Popular Items</h3>
+<div class="popular-carousel-container">
+    <button class="carousel-arrow left-arrow" id="leftCarouselArrow">&lt;</button>
+    <div class="popular-carousel-content">
+        <div class="popular-carousel">
+            <div class="food-item" data-id="pop-pizza1" data-name="Home made pizza" data-price="550">
+                <div class="food-image-wrapper">
+                    <img src="assets/kadai panner.jpg" alt="Home made pizza">
+                    <span class="discount-tag">5%</span>
+                </div>
+                <div class="item-info">
+                    <h3 class="food-title">Cheese mushroom pizza <img src="assets/Veg_symbol.png" alt="Veg Symbol" class="food-symbol"></h3>
+                    <div class="item-details">
+                        <div class="rating-time">
+                            <span class="rating-icon">★</span>
+                            <span class="rating-value">4.8</span>
+                            <span class="time">(50-79 min)</span>
+                        </div>
+                        <div class="item-actions">
+                            <span class="price-container" data-inr="550" data-discount="5">
+                                <span class="discounted-price"></span>
+                                <span class="actual-price"></span>
+                            </span>
+                            <button class="add-btn add-to-cart-btn">+</button>
+                            <div class="quantity-control">
+                                <button class="remove-from-cart-btn">-</button>
+                                <span class="quantity">0</span>
+                                <button class="add-to-cart-btn">+</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="food-item" data-id="pop-tandoori" data-name="Tandoori Chicken" data-price="650">
+                <div class="food-image-wrapper">
+                    <img src="assets/tandoori chicken.jpg" alt="Tandoori Chicken">
+                    <span class="discount-tag">10%</span>
+                </div>
+                <div class="item-info">
+                    <h3 class="food-title">Tandoori Chicken pizza<img src="assets/Non_veg_symbol.png" alt="Non-Veg Symbol" class="food-symbol"></h3>
+                    <div class="item-details">
+                        <div class="rating-time">
+                            <span class="rating-icon">★</span>
+                            <span class="rating-value">4.9</span>
+                            <span class="time">(50-79 min)</span>
+                        </div>
+                        <div class="item-actions">
+                            <span class="price-container" data-inr="650" data-discount="10">
+                                <span class="discounted-price"></span>
+                                <span class="actual-price"></span>
+                            </span>
+                            <button class="add-btn add-to-cart-btn">+</button>
+                            <div class="quantity-control">
+                                <button class="remove-from-cart-btn">-</button>
+                                <span class="quantity">0</span>
+                                <button class="add-to-cart-btn">+</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="food-item" data-id="pop-chilli" data-name="Chilli Chicken" data-price="660">
+                <div class="food-image-wrapper">
+                    <img src="assets/chilli chicken.webp" alt="Chilli Chicken">
+                    <span class="discount-tag">5%</span>
+                </div>
+                <div class="item-info">
+                    <h3 class="food-title">Chilli Chicken pizza<img src="assets/Non_veg_symbol.png" alt="Non-Veg Symbol" class="food-symbol"></h3>
+                    <div class="item-details">
+                        <div class="rating-time">
+                            <span class="rating-icon">★</span>
+                            <span class="rating-value">4.9</span>
+                            <span class="time">(50-79 min)</span>
+                        </div>
+                        <div class="item-actions">
+                            <span class="price-container" data-inr="660" data-discount="5">
+                                <span class="discounted-price"></span>
+                                <span class="actual-price"></span>
+                            </span>
+                            <button class="add-btn add-to-cart-btn">+</button>
+                            <div class="quantity-control">
+                                <button class="remove-from-cart-btn">-</button>
+                                <span class="quantity">0</span>
+                                <button class="add-to-cart-btn">+</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <button class="carousel-arrow right-arrow" id="rightCarouselArrow">&gt;</button>
+</div>
+
+<button class="request-dish-btn" id="openModalBtn">Request a Dish</button>
+
+        <section id="about-section" class="service-section">
+            <div class="service-container">
+                <h2>We are providing best<br>home cooked food delivery service.</h2>
+                <p>Away from home and craving the tasty homemade recipes? Choose from a selection of our delicious home cooked dishes</p>
+                <div class="video-wrapper">
+                    <video id="promoVideo" poster="assets/video poster.jpeg" preload="metadata">
+                        <source src="assets/promo_video.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                    <div class="play-btn" id="playBtn">
+                        <img src="assets/play-icon.png" alt="Play">
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="blog-section" class="blog-section">
+        <div class="section-container">
+            <h2>Blog</h2>
+            <p>Coming Soon!</p>
+        </div>
+    </section>
+        <section id="contact-section" class="contact-section">
+            <div class="contact-container">
+                <div class="contact-form-wrapper">
+                    <div class="form-header">
+                        <h2>Do you have a question<br>or want to become a seller?</h2>
+                        <p>Fill this form and our manager will contact you next 48 hours.</p>
+                    </div>
+                    <form>
+                        <div class="form-row">
+                            <input type="text" placeholder="Your Name" required>
+                            <input type="email" placeholder="Your e-mail" required>
+                        </div>
+                        <div class="form-row">
+                            <textarea placeholder="Your message" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">Submit</button>
+                    </form>
+                </div>
+                <div class="contact-image">
+                    <img src="assets/scooter.webp" alt="Delivery person on scooter">
+                </div>
+            </div>
+        </section>
+
+        <div class="frame-33">
+            <div class="frame-content">
+                <div class="logo">JTGeats</div>
+                <nav class="footer-nav">
+                    <ul>
+                    <li><a href="#home-section">Home</a></li>
+                    <li><a href="#about-section">About</a></li>
+                    <li><a href="#menu-section">Menu</a></li>
+                    <li><a href="#blog-section">Blog</a></li>
+                    <li><a href="#contact-section">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer"><img src="assets/facebook.webp" alt="Facebook"></a>
+                    <a href="https://www.pinterest.com/" target="_blank" rel="noopener noreferrer"><img src="assets/Pinterest.png" alt="Pinterest"></a>
+                    <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer"><img src="assets/Instagram.webp" alt="Instagram"></a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        </footer>
+
+    <div id="requestModal" class="modal">
+    <div class="modal-content">
+        <span class="close-btn" id="closeModalBtn">&times;</span>
+        <h2>Request a Dish</h2>
+        <form id="requestForm">
+            <div class="form-row">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your e-mail" required>
+            </div>
+            <div class="form-row">
+                <input type="tel" placeholder="Your phone number" required>
+            </div>
+            <div class="form-row">
+                <textarea id="dishRequestTextarea" placeholder="Tell us about the dish you want to request" required></textarea>
+            </div>
+            <span id="dishAvailabilityMessage" class="availability-message"></span>
+            
+            <div class="modal-actions">
+                <button type="button" class="cancel-btn" id="cancelRequestBtn">Cancel</button>
+                <button type="submit" class="submit-request-btn">Submit Request</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
